@@ -1,8 +1,5 @@
 ### 문세종 (Sejong Moon)
 
-### Skills
-React · TypeScript · Tailwind CSS · Emotion · TanStack Query · Zod · Axios · Git&Github
-
 ### Projects
 - [Docshunt AI](https://docshunt.ai) | AI 기반 사업계획서 자동완성 B2C SaaS | `2025.08 ~ 2026.02`
 - 아끼모 | 맞춤형 소비 습관 서비스 | `2026.05 ~ 2026.08`
